@@ -3,9 +3,14 @@ family = "Omon"
 spacing = "normal"
 serifs = "sans"
 noCvSs = true
-exportGlyphNames = false
+exportGlyphNames = true
+
+[buildPlans.Omon.ligations]
+inherits = "default-calt"
+enables = ["eqeqeq", "exeqeq", "exeqeqeq", "markdown-checkboxes"]
 
 [buildPlans.Omon.variants.design]
+two = "straight-neck-serifless"
 three = "flat-top-serifless"
 five = "oblique-flat-serifless"
 six = "open-contour"
@@ -15,18 +20,22 @@ zero = "dotted"
 capital-d = "standard-serifless"
 capital-g = "toothless-corner-serifless-hooked"
 capital-j = "serifless"
+capital-k = "symmetric-touching-serifless"
 capital-q = "crossing"
 capital-r = "standing-serifless"
 capital-s = "serifless"
 capital-w = "straight-flat-top-serifless"
 f = "flat-hook-serifless-crossbar-at-x-height"
 g = "single-storey-serifless"
+j = "flat-hook-serifed"
+k = "symmetric-touching-serifless"
 r = "hookless-serifless"
 t = "flat-hook-short-neck2"
 w = "straight-flat-top-serifless"
+tittle = "square"
 punctuation-dot = "square"
 tilde = "low"
-asterisk = "penta-low"
+asterisk = "penta-mid"
 paren = "flat-arc"
 brace = "curly-flat-boundary"
 number-sign = "slanted"
@@ -38,6 +47,11 @@ question = "corner"
 shape = 400
 menu = 400
 css = 400
+
+[buildPlans.Omon.weights.Medium]
+shape = 500
+menu = 500
+css = 500
 
 [buildPlans.Omon.weights.Bold]
 shape = 700
@@ -51,15 +65,10 @@ menu = "upright"
 css = "normal"
 
 [buildPlans.Omon.slopes.Italic]
-angle = 9.4
+angle = 11.8
 shape = "italic"
 menu = "italic"
 css = "italic"
-
-[buildPlans.Omon.weights.Medium]
-shape = 500
-menu = 500
-css = 500
 
 [buildPlans.Omon.widths.Normal]
 shape = 525
@@ -69,4 +78,8 @@ css = "normal"
 [buildPlans.Omon.metricOverride]
 xHeight = 520
 cap = 690
-
+ascender = 740
+sb = 74
+parenSize = 860
+archDepth = 165
+smallArchDepth = 165
